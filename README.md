@@ -17,8 +17,8 @@ evaluation, then deployed apps with tests and CI. B.E. Computer Science (2026, C
 |---|---|---|---|
 | **RAG Document Q&A** | Answers questions over documents with cited sources; hybrid BM25 + vector search with cross-encoder reranking | **Recall@5 98.2%** on 500 labelled questions, +8.4 pts top-1 vs best single retriever | [Live demo](https://rag-document-app-fybhiobkncnavxypwj5ush.streamlit.app) · [Code](https://github.com/rajrajeshwari2003/rag-document-qa) |
 | **Customer Churn Prediction** | Flags telecom customers likely to leave and explains why with SHAP | **ROC-AUC 0.844**; top 20% riskiest customers hold 50% of churners | [Live demo](https://customer-churn-prediction-lfweikdkcikxvmitmad45y.streamlit.app) · [Code](https://github.com/rajrajeshwari2003/customer-churn-prediction) |
-| **AI Multi-Agent Research Assistant** | LangGraph supervisor routes questions through planner, retriever, analyst and summarizer agents | Grounded answers from your own documents | [Code](https://github.com/rajrajeshwari2003/ai-multi-agent-research-assistant) |
-| **VitalScan AI** | Predicts heart disease, diabetes and kidney disease risk from clinical data | **ROC-AUC 0.89**, F1 0.88 | [Code](https://github.com/rajrajeshwari2003/health-risk-prediction) |
+| **AI Multi-Agent Research Assistant** | LangGraph supervisor routes questions through planner, retriever, analyst and summarizer agents | FAISS search over your own documents; Markdown report | [Code](https://github.com/rajrajeshwari2003/ai-multi-agent-research-assistant) |
+| **VitalScan AI** | Predicts heart disease, diabetes and kidney disease risk from clinical data | Logistic Regression vs Random Forest per disease; FastAPI backend | [Code](https://github.com/rajrajeshwari2003/health-risk-prediction) |
 
 ---
 
