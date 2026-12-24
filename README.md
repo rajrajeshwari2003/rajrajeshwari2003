@@ -4,7 +4,7 @@
 
 2026 Computer Science graduate (B.E., VTU, CGPA 8.6/10). I build machine learning projects from raw data to a working app, and I measure them on data the model has not seen.
 
-[Portfolio](https://rajrajeshwari2003.github.io) · [Resume (PDF)](https://rajrajeshwari2003.github.io/Rajrajeshwari_Khatawate_Data_Scientist_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rajrajeshwari-khatawate-/) · [Email](mailto:rajrajeshwari.khatawate@gmail.com)
+[Portfolio](https://rajrajeshwari2003.github.io) · [Resume (PDF)](https://rajrajeshwari2003.github.io/Rajrajeshwari_Khatawate_Data_Scientist_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rajrajeshwari-khatawate/) · [Email](mailto:rajrajeshwari.khatawate@gmail.com)
 
 ## Projects
 
