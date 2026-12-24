@@ -12,7 +12,7 @@
 |---|---|---|---|
 | **RAG Document Q&A** | Answers questions about documents with numbered citations, using BM25 and FAISS search plus reranking | Recall@5 of 98.2% on 500 labelled questions | [Demo](https://rag-document-app-fybhiobkncnavxypwj5ush.streamlit.app) · [Code](https://github.com/rajrajeshwari2003/rag-document-qa) |
 | **Customer Churn Prediction** | Ranks telecom customers by risk of leaving and explains each score with SHAP | ROC-AUC 0.844; the riskiest 20% contain half of all churners | [Demo](https://customer-churn-prediction-lfweikdkcikxvmitmad45y.streamlit.app) · [Code](https://github.com/rajrajeshwari2003/customer-churn-prediction) |
-| **Uber Demand Forecasting** | Forecasts pickups 24 hours ahead for 40 New York zones and shows them on a map | 15% lower error than the best baseline on an unseen month | [Demo](https://uber-demand-nyc.streamlit.app) · [Code](https://github.com/rajrajeshwari2003/uber-demand-forecasting) |
+| **Uber Demand Forecasting** | Forecasts Uber pickups in New York and Namma Metro arrivals in Bengaluru, 24 hours ahead, on a map | New York: 15% lower error than the best baseline on an unseen month | [Demo](https://uber-demand-nyc.streamlit.app) · [Code](https://github.com/rajrajeshwari2003/uber-demand-forecasting) |
 | **VitalScan AI** | Predicts heart, kidney and diabetes risk through a FastAPI backend and web form | Test ROC-AUC 0.96 kidney, 0.89 heart, 0.81 diabetes | [Code](https://github.com/rajrajeshwari2003/health-risk-prediction) |
 | **Multi-Agent Research Assistant** | LangGraph workflow that searches your files and builds a cited Markdown report | Handles PDF, DOCX, TXT and CSV | [Code](https://github.com/rajrajeshwari2003/ai-multi-agent-research-assistant) |
 
